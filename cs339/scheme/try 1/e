@@ -1,0 +1,26 @@
+#lang sicp
+(define zero
+  (lambda (f) (lambda (x) x)))
+
+(define one (lambda (f) (lambda (x) (f x))))
+
+((one (lambda (x) (+ x 1))) 0)
+
+(define succ
+  (lambda (n)
+    (lambda (f)
+      (lambda (x)
+        (f ((n f) x))))))
+
+(((succ zero) (lambda (x) (+ x 1))) 0)
+
+(define true
+  (lambda (x)
+    (lambda (y)
+      x)))
+
+(define false
+  (lambda (x)
+    (lambda (y)
+      y)))
+

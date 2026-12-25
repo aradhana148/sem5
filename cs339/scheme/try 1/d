@@ -1,0 +1,4 @@
+#lang sicp
+(define a (list 1))
+(car a)
+(cond ((null? (cdr a)) (display "yes")))

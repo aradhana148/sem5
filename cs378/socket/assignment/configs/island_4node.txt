@@ -1,0 +1,20 @@
+# island_4node.txt — 4 nodes where D is an ISLAND (no links)
+#
+#  Topology:
+#
+#   A ---4--- B ---6--- C        D  (isolated)
+#
+# VN-D will still connect to the Oracle Node, receive its link-state
+# (which shows it has zero neighbours), and appear as UNREACHABLE in every
+# other node's routing table.  Its own routing table will show A, B, C as
+# all UNREACHABLE.
+#
+# Upper-right triangle. -1 = no link.
+# Costs from A to  B   C   D
+             4	-1	-1
+
+# Costs from B to      C   D
+	6	-1
+
+# Costs from C to          D
+	-1

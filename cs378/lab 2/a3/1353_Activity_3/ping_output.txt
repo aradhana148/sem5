@@ -1,0 +1,16 @@
+PING www.cse.iitb.ac.in (10.129.3.3) 56(84) bytes of data.
+64 bytes from 10.129.3.3: icmp_seq=1 ttl=63 time=23.9 ms
+64 bytes from 10.129.3.3: icmp_seq=2 ttl=63 time=5.21 ms
+64 bytes from 10.129.3.3: icmp_seq=3 ttl=63 time=4.39 ms
+64 bytes from 10.129.3.3: icmp_seq=4 ttl=63 time=5.13 ms
+64 bytes from 10.129.3.3: icmp_seq=5 ttl=63 time=13.3 ms
+64 bytes from 10.129.3.3: icmp_seq=6 ttl=63 time=37.0 ms
+64 bytes from 10.129.3.3: icmp_seq=7 ttl=63 time=35.7 ms
+64 bytes from 10.129.3.3: icmp_seq=8 ttl=63 time=62.9 ms
+64 bytes from 10.129.3.3: icmp_seq=9 ttl=63 time=8.69 ms
+64 bytes from 10.129.3.3: icmp_seq=10 ttl=63 time=4.45 ms
+64 bytes from 10.129.3.3: icmp_seq=11 ttl=63 time=5.81 ms
+
+--- www.cse.iitb.ac.in ping statistics ---
+11 packets transmitted, 11 received, 0% packet loss, time 10173ms
+rtt min/avg/max/mdev = 4.390/18.779/62.917/18.283 ms

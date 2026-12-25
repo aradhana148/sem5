@@ -1,0 +1,21 @@
+# Write your answers below, one per line, in the form Qn=<answer>.
+# Do not remove or renumber the questions. See questions.txt for the
+# full question text.
+#
+# Q2 is multi-select: answer with comma-separated letters, e.g. Q2=C
+#
+# Q6 and Q11 are written-answer questions and are graded manually,
+# not by the autograder -- write your explanation on those lines
+# anyway.
+
+Q1=388450
+Q2=C
+Q3=8.7
+Q4=1.32
+Q5=294
+Q6=File size matches exactly. but the trace gives 1.32s and wget 0.9s so throughput is also different. This is because wget rounds up the time and rate and trace uses exact time.
+Q7=64
+Q8=1
+Q9=1987
+Q10=19471
+Q11=There is a small difference between the RTTs measured from trace file and by ping, this is due to rounding up in the ping output

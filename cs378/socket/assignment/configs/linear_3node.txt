@@ -1,0 +1,16 @@
+# linear_3node.txt — simplest possible test: 3 nodes in a line
+#
+#  Topology:
+#
+#   A ---5--- B ---2--- C
+#
+# Expect VN-B to forward VN-A's LSP to VN-C and vice-versa.
+# Routing table at A:  B via B cost 5,  C via B cost 7
+# Routing table at C:  B via B cost 2,  A via B cost 7
+#
+# Upper-right triangle. -1 = no link.
+# Costs from A to  B   C
+             5	-1
+
+# Costs from B to      C
+	2

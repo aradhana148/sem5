@@ -1,0 +1,12 @@
+#lang sicp
+(define a (list 1 2 3))
+(car (cdr (cdr a)))
+(define b (list))
+(null? b)
+
+(define sum 0)
+(define (process l)
+  (cond ((null? l) sum))
+  (cond ((null? (cdr l)) (cond ((= (remainder (car l) 2) 0) sum)
+                               (else (
+  

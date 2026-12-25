@@ -1,0 +1,11 @@
+#lang sicp
+(define pred
+  (lambda (n)
+    (lambda (f)
+      (lambda (x)
+        (car
+         ((n
+           (lambda (p)
+             (cons (cdr p)
+                   (f (cdr p)))))
+          (cons x x))

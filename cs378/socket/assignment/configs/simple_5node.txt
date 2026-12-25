@@ -1,0 +1,29 @@
+# simple_5node.txt — 5-node network (the default example from the assignment)
+#
+#  Topology (links only where cost > 0):
+#
+#         A
+#        / \
+#       3   1
+#      /     \
+#     B---2---C
+#     |        \
+#     4         1
+#     |          \
+#     D-----7-----E
+#
+#  Links : A-B:3  A-C:1  B-C:2  B-D:4  C-E:1  D-E:7
+#  No link: A-D  A-E  B-E  C-D
+#
+# Upper-right triangle only. -1 = no link.
+# Costs from A to  B   C   D   E
+             3	1	-1	-1
+
+# Costs from B to      C   D   E
+	2	4	-1
+
+# Costs from C to          D   E
+	-1	1
+
+# Costs from D to              E
+	7

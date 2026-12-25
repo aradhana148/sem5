@@ -1,0 +1,25 @@
+# ring_4node.txt — 4 nodes arranged in a ring
+#
+#  Topology:
+#
+#   A ---1--- B
+#   |         |
+#   8         2
+#   |         |
+#   D ---3--- C
+#
+# A-B cost 1, B-C cost 2, C-D cost 3, A-D cost 8
+# Dijkstra at A:
+#   to B: cost 1  via B          (direct)
+#   to C: cost 3  via B -> C
+#   to D: cost 6  via B -> C -> D  (not via A->D=8)
+#
+# Upper-right triangle. -1 = no link.
+# Costs from A to  B   C   D
+             1	-1	8
+
+# Costs from B to      C   D
+	2	-1
+
+# Costs from C to          D
+	3

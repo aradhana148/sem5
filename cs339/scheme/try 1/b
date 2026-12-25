@@ -1,0 +1,23 @@
+#lang sicp
+(define (slope p1 p2)
+  (/ (- (cdr p1) (cdr p2)) (- (car p1) (car p2))))
+
+(define a (cons 1 2))
+(define b (cons 5 4))
+
+(define (gcd a b)
+  (cond ((= a 0) b)
+        ((= b 0) a)
+        (else (cond ((> a b) (gcd b (remainder a b)))
+                    (else (gcd a (remainder b a)))))))
+
+(define (slope2 p1 p2)
+  (let (
+  (num (- (cdr p1) (cdr p2)))
+  (den (- (car p1) (car p2))))
+  (define aa (gcd num den))
+  (display (/ num aa))
+  (display "/")
+  (display (/ den aa))))
+
+(slope2 b a)
